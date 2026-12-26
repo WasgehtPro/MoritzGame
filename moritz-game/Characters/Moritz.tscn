@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://w7abvn2a8k4w"]
 
 [ext_resource type="Script" uid="uid://cetb7lo2iwvgo" path="res://Characters/moritz.gd" id="1_sjvqf"]
+[ext_resource type="Script" uid="uid://cieygrjdfwvag" path="res://Characters/pisse_logik.gd" id="2_p4s8t"]
 
 [sub_resource type="CapsuleMesh" id="CapsuleMesh_j3s18"]
 
@@ -17,3 +18,23 @@ shape = SubResource("CapsuleShape3D_j3s18")
 
 [node name="Camera3D" type="Camera3D" parent="." unique_id=1289161932]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, -0.5)
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=903505425]
+
+[node name="PisseContainer" type="VBoxContainer" parent="CanvasLayer" unique_id=1641942829]
+offset_left = 1113.0
+offset_top = 419.0
+offset_right = 1153.0
+offset_bottom = 651.0
+
+[node name="Label" type="Label" parent="CanvasLayer/PisseContainer" unique_id=485238742]
+layout_mode = 2
+text = "Pisse"
+
+[node name="ProgressBar" type="ProgressBar" parent="CanvasLayer/PisseContainer" unique_id=1282170412]
+custom_minimum_size = Vector2(0, 200)
+layout_mode = 2
+fill_mode = 3
+
+[node name="PisseLogik" type="Node" parent="." unique_id=1269181236]
+script = ExtResource("2_p4s8t")
